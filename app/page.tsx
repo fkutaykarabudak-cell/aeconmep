@@ -285,9 +285,6 @@ export default function Home() {
                     className="object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700"
                     referrerPolicy="no-referrer"
                   />
-                  <div className="absolute top-4 right-4 z-20 bg-aecon-bg/90 backdrop-blur-sm px-3 py-1 border border-aecon-border rounded-lg">
-                    <span className="text-xs font-bold text-aecon-accent uppercase tracking-wider">{project.status.split(' ')[0]}</span>
-                  </div>
                 </div>
                 <div className="p-6 flex flex-col flex-grow">
                   <h3 className="text-lg font-bold text-white mb-4 line-clamp-2 uppercase tracking-wide">

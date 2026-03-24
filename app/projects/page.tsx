@@ -8,13 +8,11 @@ import { useState } from "react";
 
 export default function ProjectsPage() {
   const { t } = useLanguage();
-  const [filterStatus, setFilterStatus] = useState<"all" | "ongoing" | "completed">("all");
   const [filterSector, setFilterSector] = useState<"all" | "hotel" | "residential" | "commercial" | "industrial" | "infrastructure">("all");
 
   const filteredProjects = PROJECTS.filter((p) => {
-    const statusMatch = filterStatus === "all" || p.statusType === filterStatus;
     const sectorMatch = filterSector === "all" || p.sector === filterSector;
-    return statusMatch && sectorMatch;
+    return sectorMatch;
   });
 
   return (
@@ -26,27 +24,6 @@ export default function ProjectsPage() {
           
           {/* Filters */}
           <div className="flex flex-col md:flex-row gap-6">
-            <div className="flex flex-wrap gap-2">
-              <button 
-                onClick={() => setFilterStatus("all")}
-                className={`px-4 py-2 text-sm font-medium uppercase tracking-wider transition-colors border rounded-full ${filterStatus === "all" ? "bg-aecon-accent text-aecon-bg border-aecon-accent" : "bg-transparent text-aecon-text-muted border-aecon-border hover:border-aecon-accent"}`}
-              >
-                {t.projectsPage.filterAll}
-              </button>
-              <button 
-                onClick={() => setFilterStatus("ongoing")}
-                className={`px-4 py-2 text-sm font-medium uppercase tracking-wider transition-colors border rounded-full ${filterStatus === "ongoing" ? "bg-aecon-accent text-aecon-bg border-aecon-accent" : "bg-transparent text-aecon-text-muted border-aecon-border hover:border-aecon-accent"}`}
-              >
-                {t.projectsPage.filterOngoing}
-              </button>
-              <button 
-                onClick={() => setFilterStatus("completed")}
-                className={`px-4 py-2 text-sm font-medium uppercase tracking-wider transition-colors border rounded-full ${filterStatus === "completed" ? "bg-aecon-accent text-aecon-bg border-aecon-accent" : "bg-transparent text-aecon-text-muted border-aecon-border hover:border-aecon-accent"}`}
-              >
-                {t.projectsPage.filterCompleted}
-              </button>
-            </div>
-
             <div className="flex flex-wrap gap-2">
               <button 
                 onClick={() => setFilterSector("all")}
@@ -100,9 +77,6 @@ export default function ProjectsPage() {
                   className="object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700"
                   referrerPolicy="no-referrer"
                 />
-                <div className="absolute top-4 right-4 z-20 bg-aecon-bg/90 backdrop-blur-sm px-3 py-1 border border-aecon-border rounded-lg">
-                  <span className="text-xs font-bold text-aecon-accent uppercase tracking-wider">{project.status.split(' ')[0]}</span>
-                </div>
               </div>
               <div className="p-6 flex flex-col flex-grow">
                 <h3 className="text-lg font-bold text-white mb-4 line-clamp-2 uppercase tracking-wide">

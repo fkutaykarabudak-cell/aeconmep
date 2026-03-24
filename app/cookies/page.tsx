@@ -58,7 +58,7 @@ export default function CookiesPage() {
           <section>
             <h2 className="text-2xl font-semibold text-aecon-accent mb-4">5. Çerez Yönetimi ve Reddetme</h2>
             <p>Tarayıcınızın ayarlarını değiştirerek çerezlere ilişkin tercihlerinizi kişiselleştirme imkanına sahipsiniz. Çerezleri tamamen engelleyebilir, silebilir veya cihazınıza bir çerez yerleştirildiğinde uyarı almayı seçebilirsiniz. Ancak, zorunlu çerezleri devre dışı bırakmanız halinde web sitemizin bazı bölümlerinin düzgün çalışmayabileceğini veya kullanıcı deneyiminizin olumsuz etkilenebileceğini lütfen unutmayın.</p>
-            <p className="mt-4">Farklı tarayıcılarda çerez ayarlarının nasıl yönetileceği hakkında bilgi almak için tarayıcınızın "Yardım" veya "Ayarlar" menüsünü inceleyebilirsiniz.</p>
+            <p className="mt-4">Farklı tarayıcılarda çerez ayarlarının nasıl yönetileceği hakkında bilgi almak için tarayıcınızın &quot;Yardım&quot; veya &quot;Ayarlar&quot; menüsünü inceleyebilirsiniz.</p>
           </section>
 
           <section>
