@@ -9,7 +9,7 @@ export const IMAGES = {
 
   // HAKKIMIZDA (ABOUT US) GÖRSELİ
   // Hakkımızda yazısının yanındaki görsel.
-  ABOUT_US: "https://picsum.photos/seed/aecon-about/800/600?grayscale",
+  ABOUT_US: "https://drive.usercontent.google.com/download?id=1C-Kd8EPfK4NtXdVfpbj5Q32hhhcD5alb&export=view&authuser=0",
 
   // HİZMETLER (SERVICES) GÖRSELLERİ
   // Bina Mekanik Tesisatları için temsil görsel
