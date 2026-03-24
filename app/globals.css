@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-aecon-bg: #0a0f16;
+  --color-aecon-accent: #c5a059;
+  --color-aecon-accent-hover: #e0b86a;
+  --color-aecon-text: #ffffff;
+  --color-aecon-text-muted: #a0aab5;
+  --color-aecon-card: #121a24;
+  --color-aecon-border: #1f2937;
+}
+
+body {
+  background-color: var(--color-aecon-bg);
+  color: var(--color-aecon-text);
+  font-family: var(--font-sans), sans-serif;
+}
