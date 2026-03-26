@@ -15,7 +15,7 @@ export default function RootLayout({children}: {children: React.ReactNode}) {
       <body className="antialiased" suppressHydrationWarning>
         <LanguageProvider>
           <Navbar />
-          <main className="min-h-screen pt-20">
+          <main className="min-h-screen">
             {children}
           </main>
           <Footer />

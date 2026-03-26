@@ -11,9 +11,9 @@ export default function ApplicationsPage() {
   const { t } = useLanguage();
 
   return (
-    <div className="min-h-screen bg-aecon-bg pt-12 pb-24">
+    <div className="min-h-screen bg-aecon-bg pt-24 md:pt-32 pb-16 md:pb-24">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="mb-16">
+        <div className="mb-12 md:mb-16">
           <h1 className="text-4xl md:text-5xl font-bold text-white mb-4 uppercase tracking-tight">{t.applications.title}</h1>
           <div className="w-20 h-1 bg-aecon-accent mb-6" />
           <p className="text-aecon-text-muted max-w-2xl text-lg">
@@ -21,7 +21,7 @@ export default function ApplicationsPage() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-10">
           {APPLICATIONS.map((app) => (
             <div key={app.id} className="group bg-aecon-card border border-aecon-border overflow-hidden flex flex-col h-full hover:border-aecon-accent/50 transition-colors rounded-2xl">
               <div className="aspect-[4/3] overflow-hidden relative shrink-0">

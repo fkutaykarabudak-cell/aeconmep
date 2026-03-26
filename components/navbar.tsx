@@ -56,7 +56,7 @@ export function Navbar() {
           <div className="hidden md:flex space-x-10 items-center">
             {[
               { href: "/#about", label: t.nav.about },
-              { href: "/#services", label: t.nav.services },
+              { href: "/services", label: t.nav.services },
               { href: "/projects", label: t.nav.projects },
               { href: "/applications", label: t.nav.applications },
               { href: "#contact", label: t.nav.contact },
@@ -130,12 +130,12 @@ export function Navbar() {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
-            className="md:hidden bg-aecon-card border-b border-aecon-border overflow-hidden"
+            className="md:hidden bg-aecon-bg/95 backdrop-blur-xl border-b border-aecon-border overflow-hidden"
           >
-            <div className="px-4 pt-4 pb-8 space-y-4">
+            <div className="px-4 pt-4 pb-8 space-y-2">
               {[
                 { href: "/#about", label: t.nav.about },
-                { href: "/#services", label: t.nav.services },
+                { href: "/services", label: t.nav.services },
                 { href: "/projects", label: t.nav.projects },
                 { href: "/applications", label: t.nav.applications },
                 { href: "#contact", label: t.nav.contact },
@@ -144,12 +144,12 @@ export function Navbar() {
                   key={item.href}
                   href={item.href}
                   onClick={() => setMobileMenuOpen(false)}
-                  className="block text-aecon-text-muted hover:text-aecon-accent text-lg font-bold uppercase tracking-widest py-2"
+                  className="block text-aecon-text-muted hover:text-aecon-accent text-lg font-bold uppercase tracking-widest py-3 px-2 rounded-lg hover:bg-aecon-card/50 transition-colors"
                 >
                   {item.label}
                 </Link>
               ))}
-              <div className="flex gap-4 pt-4 border-t border-aecon-border">
+              <div className="flex flex-wrap gap-3 pt-6 mt-4 border-t border-aecon-border px-2">
                 {languages.map((l) => (
                   <button
                     key={l.code}
@@ -157,7 +157,7 @@ export function Navbar() {
                       setLanguage(l.code);
                       setMobileMenuOpen(false);
                     }}
-                    className={`text-sm font-bold tracking-widest ${language === l.code ? 'text-aecon-accent' : 'text-aecon-text-muted'}`}
+                    className={`text-sm font-bold tracking-widest px-4 py-2 rounded-full border transition-colors ${language === l.code ? 'text-aecon-accent border-aecon-accent bg-aecon-accent/10' : 'text-aecon-text-muted border-aecon-border hover:border-aecon-text-muted'}`}
                   >
                     {l.label}
                   </button>

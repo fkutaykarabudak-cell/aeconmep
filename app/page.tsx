@@ -50,7 +50,7 @@ export default function Home() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="text-5xl md:text-7xl font-bold tracking-tighter text-white mb-6"
+            className="text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter text-white mb-6"
           >
             {t.hero.title} <span className="text-aecon-accent">MEP</span> ENGINEERING
           </motion.h1>
@@ -58,7 +58,7 @@ export default function Home() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.4 }}
-            className="text-xl md:text-2xl text-aecon-text-muted max-w-3xl mx-auto mb-10 font-light tracking-wide uppercase"
+            className="text-lg sm:text-xl md:text-2xl text-aecon-text-muted max-w-3xl mx-auto mb-10 font-light tracking-wide uppercase"
           >
             {t.hero.desc}
           </motion.p>
@@ -66,17 +66,17 @@ export default function Home() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.6 }}
-            className="flex flex-col sm:flex-row items-center justify-center gap-4"
+            className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 w-full sm:w-auto"
           >
             <Link
               href="/projects"
-              className="px-8 py-4 bg-aecon-accent text-aecon-bg font-bold uppercase tracking-widest text-sm hover:bg-aecon-accent-hover transition-all flex items-center gap-2 rounded-full"
+              className="px-8 py-4 bg-aecon-accent text-aecon-bg font-bold uppercase tracking-widest text-sm hover:bg-aecon-accent-hover transition-all flex items-center justify-center gap-2 rounded-full w-full sm:w-auto"
             >
               {t.hero.viewProjects} <ArrowRight className="h-4 w-4" />
             </Link>
             <Link
               href="#contact"
-              className="px-8 py-4 border border-aecon-accent text-aecon-accent font-bold uppercase tracking-widest text-sm hover:bg-aecon-accent/10 transition-all rounded-full"
+              className="px-8 py-4 border border-aecon-accent text-aecon-accent font-bold uppercase tracking-widest text-sm hover:bg-aecon-accent/10 transition-all rounded-full w-full sm:w-auto text-center"
             >
               {t.hero.contactUs}
             </Link>
@@ -85,9 +85,9 @@ export default function Home() {
       </section>
 
       {/* ABOUT US SECTION */}
-      <section id="about" className="py-24 bg-aecon-bg">
+      <section id="about" className="py-16 md:py-24 bg-aecon-bg">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 md:gap-16 items-center">
             <motion.div 
               initial={{ opacity: 0, x: -50 }}
               whileInView={{ opacity: 1, x: 0 }}
@@ -125,11 +125,11 @@ export default function Home() {
       </section>
 
       {/* SERVICES SECTION */}
-      <section id="services" className="py-24 bg-aecon-card border-y border-aecon-border">
+      <section id="services" className="py-16 md:py-24 bg-aecon-card border-y border-aecon-border">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div 
             {...fadeInUp}
-            className="text-center mb-16"
+            className="text-center mb-12 md:mb-16"
           >
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-2 uppercase tracking-tight">{t.services.title}</h2>
             <div className="w-20 h-1 bg-aecon-accent mx-auto mb-6" />
@@ -244,15 +244,28 @@ export default function Home() {
               </ul>
             </motion.div>
           </div>
+
+          <motion.div 
+            {...fadeInUp}
+            className="mt-16 text-center"
+          >
+            <Link 
+              href="/services"
+              className="inline-flex items-center gap-2 bg-aecon-accent text-aecon-bg px-8 py-4 font-bold uppercase tracking-widest hover:bg-white transition-colors group rounded-full"
+            >
+              {t.servicesPage.viewDetails}
+              <ArrowRight className="h-5 w-5 group-hover:translate-x-1 transition-transform" />
+            </Link>
+          </motion.div>
         </div>
       </section>
 
       {/* PROJECTS SECTION */}
-      <section id="projects" className="py-24 bg-aecon-bg">
+      <section id="projects" className="py-16 md:py-24 bg-aecon-bg">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div 
             {...fadeInUp}
-            className="flex flex-col md:flex-row justify-between items-end mb-16 gap-6"
+            className="flex flex-col md:flex-row justify-between items-start md:items-end mb-12 md:mb-16 gap-6"
           >
             <div>
               <h2 className="text-3xl md:text-4xl font-bold text-white mb-2 uppercase tracking-tight">{t.projects.title}</h2>

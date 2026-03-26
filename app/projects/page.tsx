@@ -16,9 +16,9 @@ export default function ProjectsPage() {
   });
 
   return (
-    <div className="min-h-screen bg-aecon-bg pt-12 pb-24">
+    <div className="min-h-screen bg-aecon-bg pt-24 md:pt-32 pb-16 md:pb-24">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="mb-12">
+        <div className="mb-8 md:mb-12">
           <h1 className="text-4xl md:text-5xl font-bold text-white mb-4 uppercase tracking-tight">{t.projectsPage.title}</h1>
           <div className="w-20 h-1 bg-aecon-accent mb-8" />
           
@@ -65,7 +65,7 @@ export default function ProjectsPage() {
           </div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
           {filteredProjects.map((project) => (
             <div key={project.id} className="group relative bg-aecon-card border border-aecon-border overflow-hidden flex flex-col h-full rounded-2xl">
               <div className="aspect-[4/3] overflow-hidden relative shrink-0">
