@@ -4,7 +4,7 @@ import { useLanguage } from "@/contexts/LanguageContext";
 import { IMAGES } from "@/config/images";
 import Image from "next/image";
 import { motion } from "motion/react";
-import { Building2, Factory, CheckCircle2, Zap, Settings, Wrench, Leaf, Activity, ShieldCheck, PenTool } from "lucide-react";
+import { Building2, Factory, CheckCircle2 } from "lucide-react";
 
 export default function ServicesPage() {
   const { t } = useLanguage();
@@ -15,21 +15,6 @@ export default function ServicesPage() {
     viewport: { once: true },
     transition: { duration: 0.6 }
   };
-
-  const electricalServices = [
-    { id: 'elec', icon: Zap },
-    { id: 'panel', icon: Settings },
-    { id: 'auto', icon: Activity },
-    { id: 'renew', icon: Zap }
-  ];
-
-  const mechanicalServices = [
-    { id: 'mech', icon: Wrench },
-    { id: 'energy', icon: Leaf },
-    { id: 'test', icon: ShieldCheck },
-    { id: 'maint', icon: Activity },
-    { id: 'eng', icon: PenTool }
-  ];
 
   return (
     <div className="min-h-screen bg-aecon-bg pt-24 md:pt-32 pb-16 md:pb-24">
@@ -134,107 +119,6 @@ export default function ServicesPage() {
               ))}
             </ul>
           </motion.div>
-        </div>
-
-        {/* Other Services */}
-        <div className="pt-16 border-t border-aecon-border">
-          <motion.div 
-            {...fadeInUp}
-            className="mb-12"
-          >
-            <h2 className="text-3xl font-bold text-white mb-4 uppercase tracking-tight">{t.servicesPage.otherServicesTitle}</h2>
-            <div className="w-16 h-1 bg-aecon-accent" />
-          </motion.div>
-
-          {/* Electrical Services */}
-          <div className="mb-16">
-            <motion.div 
-              {...fadeInUp}
-              className="mb-8 flex items-center gap-3"
-            >
-              <div className="p-2 bg-aecon-accent/10 text-aecon-accent rounded-lg">
-                <Zap className="h-6 w-6" />
-              </div>
-              <h3 className="text-2xl font-bold text-white uppercase tracking-tight">
-                {/* @ts-ignore */}
-                {t.servicesPage.electricalTitle}
-              </h3>
-            </motion.div>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-              {electricalServices.map((service, idx) => {
-                const Icon = service.icon;
-                // @ts-ignore
-                const itemData = t.servicesPage.items[service.id];
-                
-                return (
-                  <motion.div
-                    key={service.id}
-                    initial={{ opacity: 0, y: 20 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true }}
-                    transition={{ delay: idx * 0.1 }}
-                    className="bg-aecon-card border border-aecon-border p-6 rounded-xl hover:border-aecon-accent/50 transition-colors"
-                  >
-                    <div className="p-3 bg-aecon-accent/10 text-aecon-accent rounded-lg inline-block mb-4">
-                      <Icon className="h-6 w-6" />
-                    </div>
-                    <h3 className="text-lg font-bold text-white mb-3 leading-tight">
-                      {itemData.title}
-                    </h3>
-                    <p className="text-aecon-text-muted text-sm leading-relaxed">
-                      {itemData.desc}
-                    </p>
-                  </motion.div>
-                );
-              })}
-            </div>
-          </div>
-
-          {/* Mechanical Services */}
-          <div>
-            <motion.div 
-              {...fadeInUp}
-              className="mb-8 flex items-center gap-3"
-            >
-              <div className="p-2 bg-aecon-accent/10 text-aecon-accent rounded-lg">
-                <Wrench className="h-6 w-6" />
-              </div>
-              <h3 className="text-2xl font-bold text-white uppercase tracking-tight">
-                {/* @ts-ignore */}
-                {t.servicesPage.mechanicalTitle}
-              </h3>
-            </motion.div>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-              {mechanicalServices.map((service, idx) => {
-                const Icon = service.icon;
-                // @ts-ignore
-                const itemData = t.servicesPage.items[service.id];
-                
-                return (
-                  <motion.div
-                    key={service.id}
-                    initial={{ opacity: 0, y: 20 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true }}
-                    transition={{ delay: idx * 0.1 }}
-                    className="bg-aecon-card border border-aecon-border p-6 rounded-xl hover:border-aecon-accent/50 transition-colors"
-                  >
-                    <div className="p-3 bg-aecon-accent/10 text-aecon-accent rounded-lg inline-block mb-4">
-                      <Icon className="h-6 w-6" />
-                    </div>
-                    <h3 className="text-lg font-bold text-white mb-3 leading-tight">
-                      {itemData.title}
-                    </h3>
-                    <p className="text-aecon-text-muted text-sm leading-relaxed">
-                      {itemData.desc}
-                    </p>
-                  </motion.div>
-                );
-              })}
-            </div>
-          </div>
         </div>
 
       </div>

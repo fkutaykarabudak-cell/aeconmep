@@ -1,5 +1,16 @@
 export const PROJECTS = [
   {
+    id: "karasu-limani",
+    name: "KARASU LİMANI",
+    investor: "IC İÇTAŞ",
+    capacity: "Genel Kargo: 6.000.000 Ton/Yıl\nKonteyner: 150.000 Teu/Yıl\nRo-Ro: 110.000 Adet-Araç/Yıl",
+    location: "Karasu / SAKARYA",
+    scope: "Mechanical Installation Design & Consulting Services",
+    sector: "infrastructure",
+    imageKey: "PROJECT_KARASU",
+    featured: true,
+  },
+  {
     id: "regnum",
     name: "REGNUM THE CROWN HOTEL",
     investor: "REGNUM İnş.Turz.",

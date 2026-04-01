@@ -47,7 +47,7 @@ export function Navbar() {
                   referrerPolicy="no-referrer"
                 />
               </div>
-              <span className={`font-sans font-bold text-white uppercase tracking-widest transition-all duration-500 ${scrolled ? 'text-[8px] md:text-[9px] mt-0.5' : 'text-[9px] md:text-[11px] mt-1'}`}>
+              <span className={`font-sans font-bold text-white uppercase tracking-widest transition-all duration-500 text-center ${scrolled ? 'text-[8px] md:text-[9px] mt-0.5' : 'text-[9px] md:text-[11px] mt-1'}`}>
                 MEP Mühendislik A.Ş.
               </span>
             </Link>

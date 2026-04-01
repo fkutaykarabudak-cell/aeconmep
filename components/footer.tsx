@@ -13,14 +13,14 @@ export function Footer() {
   return (
     <footer className="bg-aecon-card border-t border-aecon-border pt-20 pb-10" id="contact">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-16 mb-20">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8 lg:gap-12 mb-20">
           <motion.div 
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             className="sm:col-span-2 lg:col-span-1"
           >
-            <div className="flex flex-col items-center md:items-start gap-2 mb-8">
+            <div className="flex flex-col items-center gap-2 mb-8">
               <div className="relative h-20 w-56 flex items-center justify-center">
                 <Image
                   src={IMAGES.LOGO}
@@ -30,11 +30,11 @@ export function Footer() {
                   referrerPolicy="no-referrer"
                 />
               </div>
-              <span className="font-sans font-bold text-white uppercase tracking-widest text-sm mt-2">
+              <span className="font-sans font-bold text-white uppercase tracking-widest text-sm mt-2 text-center">
                 MEP Mühendislik A.Ş.
               </span>
             </div>
-            <p className="text-aecon-text-muted text-sm leading-relaxed max-w-xs text-center md:text-left">
+            <p className="text-aecon-text-muted text-sm leading-relaxed max-w-xs text-center mx-auto">
               {t.footer.desc}
             </p>
           </motion.div>
@@ -46,7 +46,7 @@ export function Footer() {
             transition={{ delay: 0.1 }}
             className="sm:col-span-1"
           >
-            <h3 className="text-white font-bold uppercase tracking-[0.2em] mb-8 text-xs border-l-2 border-aecon-accent pl-4">{t.footer.contact}</h3>
+            <h3 className="text-white font-bold uppercase tracking-[0.2em] mb-8 text-xs border-l-2 border-aecon-accent pl-4">Ankara Merkez Ofis</h3>
             <ul className="space-y-6">
               <li className="flex items-start gap-4 text-aecon-text-muted text-sm group">
                 <div className="h-10 w-10 rounded-full bg-aecon-bg border border-aecon-border flex items-center justify-center shrink-0 group-hover:border-aecon-accent transition-colors">
@@ -75,6 +75,24 @@ export function Footer() {
                 <a href="https://wa.me/905320690024" target="_blank" rel="noopener noreferrer" className="hover:text-aecon-accent transition-colors">
                   {t.contact.whatsapp}
                 </a>
+              </li>
+            </ul>
+          </motion.div>
+
+          <motion.div 
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.15 }}
+            className="sm:col-span-1"
+          >
+            <h3 className="text-white font-bold uppercase tracking-[0.2em] mb-8 text-xs border-l-2 border-aecon-accent pl-4">Antalya Ofis</h3>
+            <ul className="space-y-6">
+              <li className="flex items-start gap-4 text-aecon-text-muted text-sm group">
+                <div className="h-10 w-10 rounded-full bg-aecon-bg border border-aecon-border flex items-center justify-center shrink-0 group-hover:border-aecon-accent transition-colors">
+                  <MapPin className="h-5 w-5 text-aecon-accent" />
+                </div>
+                <span className="pt-2">ŞİRİNYALI MAH. 1524 SOK. YEŞİLPARK APARTMANI NO:3 DAİRE:2 MURATPAŞA ANTALYA TÜRKİYE</span>
               </li>
             </ul>
           </motion.div>

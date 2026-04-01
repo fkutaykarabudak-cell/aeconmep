@@ -27,6 +27,7 @@ export const IMAGES = {
   PROJECT_TUZ_GOLU: "https://picsum.photos/seed/aecon-proj-6/800/600?grayscale",
   
   // YENİ EKLENEN PROJELER İÇİN GÖRSEL ALANLARI
+  PROJECT_KARASU: "https://picsum.photos/seed/aecon-karasu/800/600?grayscale",
   PROJECT_GREENWOOD: "https://picsum.photos/seed/aecon-greenwood/800/600?grayscale",
   PROJECT_ANKARA_POLICE: "https://picsum.photos/seed/aecon-ankara-police/800/600?grayscale",
   PROJECT_CROWNE_PLAZA: "https://picsum.photos/seed/aecon-crowne-plaza/800/600?grayscale",

@@ -314,7 +314,7 @@ export default function Home() {
                     </div>
                     <div className="flex justify-between items-start pb-2">
                       <span className="text-xs uppercase tracking-wider text-aecon-text-muted opacity-70 w-1/3">{t.projects.capacity}</span>
-                      <span className="text-xs text-white font-medium text-right w-2/3 line-clamp-2" title={project.capacity}>{project.capacity}</span>
+                      <span className="text-xs text-white font-medium text-right w-2/3 whitespace-pre-line" title={project.capacity}>{project.capacity}</span>
                     </div>
                   </div>
                 </div>
